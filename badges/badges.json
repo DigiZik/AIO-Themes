@@ -1,0 +1,330 @@
+{
+  "badges": [
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/final-cut.svg?v=5",
+      "label": "FINAL CUT",
+      "match": "^(?!(The[ ._-])?Final[ ._-]Cut[ ._-](19|20)\\d\\d).*\\bfinal[ ._-]?cut\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/dir-cut.svg?v=5",
+      "label": "DIR CUT",
+      "match": "^Director's Cut$|\\bdirector'?s?[ ._-]?cut\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/redux.svg?v=5",
+      "label": "REDUX",
+      "match": "\\bredux\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/rogue-cut.svg?v=5",
+      "label": "ROGUE CUT",
+      "match": "\\brogue[ ._-]?cut\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/ultimate.svg?v=5",
+      "label": "ULTIMATE",
+      "match": "^Ultimate Edition$|\\bultimate[ ._-]?(cut|edition)\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/extended.svg?v=5",
+      "label": "EXTENDED",
+      "match": "^Extended(?: Edition)?$|\\bextended[ ._-]?(?:cut|edition|version)\\b|(?:^|[._-])extended(?=[._-]|$)(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d))|version[ ._-]?longue"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/roadshow.svg?v=5",
+      "label": "ROADSHOW",
+      "match": "\\broadshow\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/unrated.svg?v=5",
+      "label": "UNRATED",
+      "match": "^.*\\bunrated\\b(?:[ ._-]?(?:cut|edition|version)\\b|(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d)))"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/uncut.svg?v=5",
+      "label": "UNCUT",
+      "match": "^Uncut$|version[ ._-]?integrale"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/uncensored.svg?v=5",
+      "label": "UNCENSORED",
+      "match": "^.*\\buncensored\\b(?:[ ._-]?(?:cut|edition|version)\\b|(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d)))"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/definitive.svg?v=5",
+      "label": "DEFINITIVE",
+      "match": "\\bdefinitive[ ._-]?(cut|edition)\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/special-ed.svg?v=5",
+      "label": "SPECIAL ED",
+      "match": "\\bspecial[ ._-]?edition\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/intl-cut.svg?v=5",
+      "label": "INTL CUT",
+      "match": "\\binternational[ ._-]?(cut|version)\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/alt-cut.svg?v=5",
+      "label": "ALT CUT",
+      "match": "\\balternat(e|ive)[ ._-]?(cut|version)\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/assembly.svg?v=5",
+      "label": "ASSEMBLY",
+      "match": "\\bassembly[ ._-]?cut\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/producer-cut.svg?v=5",
+      "label": "PRODUCER CUT",
+      "match": "\\bproducers?'?[ ._-]?cut\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/workprint.svg?v=5",
+      "label": "WORKPRINT",
+      "match": "\\bworkprint\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/tv-cut.svg?v=5",
+      "label": "TV CUT",
+      "match": "\\b(tv|television)[ ._-]?(cut|version)\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/b-and-w.svg?v=5",
+      "label": "B&W",
+      "match": "black[ ._-]?(and|&)[ ._-]?(chrome|white)|\\bnoir[ ._-]?(edition|version)\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/despecialized.svg?v=5",
+      "label": "DESPECIALIZED",
+      "match": "\\bdespeciali[sz]ed\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/anniversary.svg?v=5",
+      "label": "ANNIVERSARY",
+      "match": "\\banniversary[ ._-]?edition\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/collector.svg?v=5",
+      "label": "COLLECTOR",
+      "match": "\\bcollector'?s?[ ._-]?edition\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/diamond.svg?v=5",
+      "label": "DIAMOND",
+      "match": "\\bdiamond[ ._-]?edition\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/platinum.svg?v=5",
+      "label": "PLATINUM",
+      "match": "\\bplatinum[ ._-]?edition\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "ed",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/theatrical.svg?v=5",
+      "label": "THEATRICAL",
+      "match": "\\btheatrical\\b"
+    },
+    {
+      "color": "#FFE8AB",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/imax.png?v=5",
+      "label": "IMAX",
+      "match": "\\bimax\\b"
+    },
+    {
+      "color": "#EEE9FA",
+      "group": "rem",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/remastered.svg?v=5",
+      "label": "REMASTERED",
+      "match": "\\bremaster(?:ed)?\\b|^.*\\brestor(?:ed|ation)\\b(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d))"
+    },
+    {
+      "label": "The Criterion Collection",
+      "match": "^Criterion Collection$|\\bcriterion[ ._-]?(?:collection|edition)\\b|\\bcriterion\\b(?!.*[^a-z0-9](?:(?:19|20)\\d\\d(?![a-z0-9])|S\\d{1,2}[ ._-]?E\\d))",
+      "color": "#FFE8AB",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/criterion-wordmark.png?v=5"
+    },
+    {
+      "label": "OPEN MATTE",
+      "match": "open[ ._-]?matte",
+      "color": "#EEE9FA",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/open-matte.svg?v=5"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/vision.png?v=5",
+      "label": "Dolby Vision",
+      "match": "\\b(?:DV|DoVi|Dolby[ ._-]*Vision)\\b"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hdr10plus-white.png?v=4",
+      "label": "HDR10+",
+      "match": "\\bHDR10\\+(?!\\w)|\\bHDR10[ ._-]*PLUS\\b|\\bHDR10P\\b"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hdr10.svg?v=5",
+      "label": "HDR10",
+      "match": "\\bHDR[ ._-]?10\\b(?!\\+|[ ._-]*PLUS|P\\b)"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/hlg.svg?v=5",
+      "label": "HLG",
+      "match": "\\bHLG\\b"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hdr.png?v=5",
+      "label": "HDR",
+      "match": "\\bHDR\\b(?![ ._-]?10\\b)"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/sdr.svg?v=5",
+      "label": "SDR",
+      "match": "\\bSDR\\b"
+    },
+    {
+      "color": "#FFE8AB",
+      "group": "hdr",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/10bit.svg?v=5",
+      "label": "10BIT",
+      "match": "\\b10[ ._-]?bit\\b"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "audio",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/atmos.png?v=5",
+      "label": "Dolby Atmos",
+      "match": "\\b(?:Dolby[ ._-]*)?Atmos\\b"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "audio",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/dtsx.png?v=5",
+      "label": "DTS:X",
+      "match": "\\bDTS[ .:_-]*X\\b"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "audio",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/truehd.png?v=5",
+      "label": "Dolby TrueHD",
+      "match": "\\b(?:Dolby[ ._-]*)?True[ ._-]*HD\\b"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "audio",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/dtshd.png?v=5",
+      "label": "DTS-HD Master Audio",
+      "match": "\\bDTS[ ._-]*HD[ ._-]*(?:MA|Master(?:[ ._-]*Audio)?)\\b"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "audio",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/ddplus.png?v=5",
+      "label": "Dolby Digital Plus",
+      "match": "(?:\\bDD\\+(?!\\w)|\\bDDP(?:\\b|(?=\\d))|\\bE-?AC-?3\\b|\\bDolby[ ._-]*Digital[ ._-]*Plus\\b)"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "ch",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/7-1.svg?v=5",
+      "label": "7.1",
+      "match": "(?:^|\\b)7\\.1(?:\\b|$)"
+    },
+    {
+      "color": "#DFFAF4",
+      "group": "ch",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/5-1.svg?v=5",
+      "label": "5.1",
+      "match": "(?:^|\\b)5\\.1(?:\\b|$)"
+    },
+    {
+      "color": "#E9F2FF",
+      "group": "enc",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hevc.svg?v=5",
+      "label": "HEVC",
+      "match": "\\b(?:HEVC|H\\.?265|x265)\\b"
+    },
+    {
+      "color": "#E9F2FF",
+      "group": "enc",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/av1.png?v=4",
+      "label": "AV1",
+      "match": "\\bAV1\\b"
+    },
+    {
+      "color": "#E9F2FF",
+      "group": "enc",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/avc.svg?v=5",
+      "label": "H.264",
+      "match": "\\b(?:AVC|H\\.?264|x264)\\b"
+    },
+    {
+      "color": "#E9F2FF",
+      "group": "enc",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/vp9.svg?v=5",
+      "label": "VP9",
+      "match": "\\bVP9\\b"
+    }
+  ]
+}
